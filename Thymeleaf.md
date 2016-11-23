@@ -49,4 +49,4 @@ If statements in thymeleaf hide or show the tag and its contents based on its va
 This code checks to see if List<?> object `list` is not empty. If it is, the tag and its contents disappear.
 
 ##Conclusion
-Any info that isn't here can be found quickly with a google search. A useful resource is [this].(http://www.thymeleaf.org/doc/tutorials/2.1/usingthymeleaf.html) That serves as a more complicated guide to thymeleaf. Most info you need can be found there but will take a while to find so I recommend a google search first.
+Any info that isn't here can be found quickly with a google search. A useful resource is [this](http://www.thymeleaf.org/doc/tutorials/2.1/usingthymeleaf.html). That serves as a more complicated guide to thymeleaf. Most info you need can be found there but will take a while to find so I recommend a google search first.
